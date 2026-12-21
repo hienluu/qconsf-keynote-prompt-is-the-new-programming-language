@@ -1,4 +1,4 @@
-# Prompt Engineering: Is it a New Programming Language? — Revisited
+# QCon SF Keynote: Prompt Is the New Programming Language
 
 - **Keynote:** QCon San Francisco, Wednesday, November 20, 2024 · Hien Luu
 - **Session page:** [qconsf.com](https://qconsf.com/keynote/nov2024/prompt-engineering-it-new-programming-language)
